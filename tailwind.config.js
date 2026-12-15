@@ -4,9 +4,7 @@ module.exports = {
   content: [
     './index.html',
     './_imports/*.html',
-    './style.css',
-    './pl/*.html',
-    './o-nas/*.html',
+    './{pl,en,fr,ua,o-nas,aktualnosci,ip}/*.html',
   ],
   darkMode: 'media', // or 'media' or 'class'
   theme: {
