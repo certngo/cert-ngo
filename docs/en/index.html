@@ -1,165 +1,308 @@
-
-    <!DOCTYPE html>
-<html lang="pl">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bezpieczeństwo teleinformatyczne organizacji pozarządowych</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap">
-    <link rel="stylesheet" href="/src/styles.css" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#1e212b">
-    
-    <meta name="title" content="Bezpieczeństwo teleinformatyczne organizacji pozarządowych">
-    <meta name="description" content="Celem projektu Cert NGO jest wspieranie organizacji pozarządowych w budowaniu świadomości cyfrowej oraz reagowaniu na zagrożenia dla bezpieczeństwa systemów informatycznych.">
-    <meta name="msapplication-TileColor" content="#1e212b">
-    <meta name="theme-color" content="#1e212b">
-
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://cert.ngo/">
-    <meta property="og:title" content="Bezpieczeństwo teleinformatyczne organizacji pozarządowych">
-    <meta property="og:description" content="Celem projektu Cert NGO jest wspieranie organizacji pozarządowych w budowaniu świadomości cyfrowej oraz reagowaniu na zagrożenia dla bezpieczeństwa systemów informatycznych.">
-    <meta property="og:image" content="https://cert.ngo/img/og.png">
-    
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://cert.ngo/">
-    <meta property="twitter:title" content="Bezpieczeństwo teleinformatyczne organizacji pozarządowych">
-    <meta property="twitter:description" content="Celem projektu Cert NGO jest wspieranie organizacji pozarządowych w budowaniu świadomości cyfrowej oraz reagowaniu na zagrożenia dla bezpieczeństwa systemów informatycznych.">
-    <meta property="twitter:image" content="https://cert.ngo/img/og.png">
-  
-  </head>
-  <body class="font-lato">
-
-  <nav class="bg-4sektor px-2 sm:px-4 py-2.5 dark:bg-gray-800">
-  <div class="container flex flex-wrap justify-between items-center mx-auto">
-    <a href="https://cert.ngo" class="flex items-center">
-      <img src="/img/logo.svg" alt="CERT.NGO" width="192" height="64" class="h-16 w-auto mt-6">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070e15">
+  <title>Digital security for NGOs – CERT.NGO</title>
+  <meta name="description" content="We help non-governmental organisations protect their data, prevent cyberattacks and respond to incidents. Our support is free of charge.">
+  <meta property="og:title" content="Digital security for NGOs – CERT.NGO">
+  <meta property="og:description" content="We help non-governmental organisations protect their data, prevent cyberattacks and respond to incidents. Our support is free of charge.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://cert.ngo/img/og.png">
+  <link rel="canonical" href="/en/">
+  <link rel="alternate" hreflang="pl" href="/">
+  <link rel="alternate" hreflang="en" href="/en/">
+  <link rel="alternate" hreflang="uk" href="/ua/">
+  <link rel="alternate" hreflang="fr" href="/fr/">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="/en/"><img src="/assets/cert-ngo.svg" alt="CERT.NGO" width="160" height="47"></a>
+      <nav class="navigation" id="navigation" aria-label="Menu">
+        <a href="#jak-pomagamy">How we help</a>
+        <a href="#dla-kogo">Who we help</a>
+        <a href="#materialy">Resources</a>
+        <a href="/en/about/">About us</a>
+        <a href="#kontakt" class="menu-contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <details class="language">
+    <summary aria-label="Choose a language · English">
+      <svg class="icon icon-globe" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#globe"></use>
+  </svg><span>EN</span><svg class="icon icon-chevron-down" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#chevron-down"></use>
+  </svg>
+    </summary>
+    <div class="language-options"><a lang="pl" hreflang="pl" href="/">
+      Polski
     </a>
-    <button data-collapse-toggle="mobile-menu" type="button" class="mobile-menu inline-flex items-center p-2 ml-3 text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="mobile-menu" aria-expanded="false">
-      <span class="sr-only">Open main menu</span>
-      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"></path></svg>
-      <svg class="hidden w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+<a lang="en" hreflang="en" href="/en/" aria-current="true">
+      English<svg class="icon icon-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#check"></use>
+  </svg>
+    </a>
+<a lang="uk" hreflang="uk" href="/ua/">
+      Українська
+    </a>
+<a lang="fr" hreflang="fr" href="/fr/">
+      Français
+    </a></div>
+  </details>
+        <a href="#kontakt" class="button secondary contact-button"><svg class="icon icon-mail" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#mail"></use>
+  </svg>Contact</a>
+        <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu" data-close="Close">
+          <svg class="icon icon-menu" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#menu"></use>
+  </svg><svg class="icon icon-x" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#x"></use>
+  </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+    <div class="container hero-inner">
+      <div class="hero-art" aria-hidden="true">
+        <img src="/assets/shield.webp" width="1536" height="1024" alt="" fetchpriority="high">
+      </div>
+      <div class="hero-copy">
+        <h1 id="headline">Digital security<br><em>for NGOs</em></h1>
+        <p>We help non-governmental organisations protect their data, prevent cyberattacks and respond to incidents. Our support is free of charge.</p>
+        <div class="hero-actions">
+          <a class="button primary" data-service="incydent" href="mailto:help@cert.ngo?subject=Incident%20report"><svg class="icon icon-siren" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#siren"></use>
+  </svg>Report incident</a>
+          <a class="button secondary" data-service="audyt" href="mailto:audyt@cert.ngo?subject=Security%20audit%20request"><svg class="icon icon-clipboard-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#clipboard-check"></use>
+  </svg>Request audit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+<section class="services" id="jak-pomagamy" aria-labelledby="services-title">
+    <div class="container">
+      <h2 class="marked" id="services-title">How we help</h2>
+      <div class="service-grid"><a class="service-card" data-service="incydent" href="mailto:help@cert.ngo?subject=Incident%20report"><div class="service-top">
+        <span class="service-icon incydent" aria-hidden="true"></span>
+        <span class="expand"><svg class="icon icon-plus" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#plus"></use>
+  </svg></span>
+      </div>
+      <h3>Incident response</h3>
+      <p>We help you regain access to your accounts and limit the damage after a breach.</p></a>
+<a class="service-card" data-service="audyt" href="mailto:audyt@cert.ngo?subject=Security%20audit%20request"><div class="service-top">
+        <span class="service-icon audyt" aria-hidden="true"></span>
+        <span class="expand"><svg class="icon icon-plus" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#plus"></use>
+  </svg></span>
+      </div>
+      <h3>Security audits</h3>
+      <p>We review your websites, networks and systems and suggest what to fix first.</p></a>
+<a class="service-card" data-service="monitoring" href="mailto:help@cert.ngo?subject=Threat%20monitoring%20for%20an%20NGO"><div class="service-top">
+        <span class="service-icon monitoring" aria-hidden="true"></span>
+        <span class="expand"><svg class="icon icon-plus" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#plus"></use>
+  </svg></span>
+      </div>
+      <h3>Threat monitoring</h3>
+      <p>We monitor your networks and systems and alert you when we detect a threat.</p></a>
+<a class="service-card" data-service="szkolenia" href="mailto:help@cert.ngo?subject=Training%20or%20advice%20for%20an%20NGO"><div class="service-top">
+        <span class="service-icon szkolenia" aria-hidden="true"></span>
+        <span class="expand"><svg class="icon icon-plus" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#plus"></use>
+  </svg></span>
+      </div>
+      <h3>Training and advice</h3>
+      <p>We teach teams how to recognise scams and use digital tools safely.</p></a></div>
+    </div>
+  </section>
+<section class="container audience" id="dla-kogo" aria-labelledby="audience-title">
+    <img class="audience-photo" src="/assets/support.webp" width="1260" height="840" loading="lazy" alt="">
+    <div class="audience-text">
+      <h2 class="marked" id="audience-title">Who can get help?</h2>
+      <p>Our free support is available to foundations, associations and other non-governmental organisations.</p>
+      <p>Our capacity is limited. We give priority to organisations that</p>
+      <ul><li><svg class="icon icon-circle-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#circle-check"></use>
+  </svg>protect human rights</li>
+<li><svg class="icon icon-circle-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#circle-check"></use>
+  </svg>fight discrimination</li>
+<li><svg class="icon icon-circle-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#circle-check"></use>
+  </svg>support refugees</li></ul>
+    </div>
+  </section>
+<section id="materialy" class="container resource" aria-labelledby="resource-title">
+    <div class="resource-copy">
+      <p class="label">Guide for NGOs</p>
+      <h2 id="resource-title">Digital Security Plan</h2>
+      <p>Who has access to your organisation’s email? What would you do if you lost access to your files? Work through the questions as a team and decide what to improve first.</p>
+      <div class="download-row">
+        <a class="button dark" href="/Plan_Bezpieczenstwa_Cyfrowego.pdf" type="application/pdf" hreflang="pl" download>
+          <svg class="icon icon-download" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#download"></use>
+  </svg>Download the guide
+        </a>
+        <span>PDF · 27 pages · 590 KB · In Polish</span>
+      </div>
+    </div>
+    <div class="pages" aria-hidden="true">
+      <img src="/assets/page-02.png" width="619" height="800" loading="lazy" alt="">
+      <img src="/assets/page-01.png" width="619" height="800" loading="lazy" alt="">
+    </div>
+  </section>
+  </main>
+  <footer id="kontakt">
+    <div class="container footer-grid">
+      <div class="footer-main">
+        <a class="brand" href="/en/"><img src="/assets/cert-ngo.svg" alt="CERT.NGO" width="160" height="47"></a>
+        <address><a lang="pl" href="https://4sektor.pl/">Fundacja Czwarty Sektor</a><br>ul. Chmielna 122/113<br>00-801 Warsaw, Poland</address>
+      </div>
+      <div>
+        <h2>Incidents and enquiries</h2>
+        <div class="mail-address">
+    <a class="mail-link" href="mailto:help@cert.ngo">help@cert.ngo</a>
+    <button class="copy" type="button" data-copy="help@cert.ngo" aria-label="Copy email address · help@cert.ngo" title="Copy email address">
+      <svg class="icon icon-copy" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#copy"></use>
+  </svg><svg class="icon icon-check-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#check-check"></use>
+  </svg>
     </button>
-    <div class="hidden w-full md:block md:w-auto" id="mobile-menu">
-      <ul class="flex flex-col mt-4 md:flex-row md:space-x-8 md:mt-0 md:text-sm md:font-medium">
-        <li>
-          <a href="/aktualnosci" class="hidden text-center block text-xl py-2 pr-4 pl-3 text-white rounded md:bg-transparent md:text-white md:p-0 dark:text-white" aria-current="page">Aktualności</a>
-        </li>
-        <li>
-          <a href="/o-nas" class="text-center block text-xl  py-2 pr-4 pl-3 text-white rounded md:bg-transparent md:text-white md:p-0 dark:text-white" aria-current="page">O nas</a>
-        </li>
-     
-    
-      </ul>
-    </div>
+    <span class="copy-status" role="status" data-copied="Email address copied" data-selected="Address selected. Copy it manually."></span>
   </div>
-</nav>
-<script>
-  const btn = document.querySelector("button.mobile-menu");
-  const menu = document.querySelector("#mobile-menu");
-
-  btn.addEventListener("click", () => {
-    menu.classList.toggle("hidden");
-  });
-</script>
-
-
-
-    <section class="px-16 pb-16 bg-4sektor">
-      <h1
-        class="items-center py-8 mx-auto text-2xl font-extrabold text-center text-white sm:text-4xl md:py-12 max-w-7xl md:text-left md:items-start">
-        Bezpieczeństwo teleinformatyczne <span class="text-greenish">organizacji</span> pozarządowych</h1>
-  
-      <div class="grid grid-cols-1 gap-4 mx-auto max-w-7xl md:grid-cols-3 md:mb-16">
-        <div class="items-center justify-center text-center text-white md:text-left md:items-start md:justify-start">Celem
-          projektu Cert NGO jest wspieranie organizacji pozarządowych w budowaniu świadomości cyfrowej oraz reagowaniu na
-          zagrożenia dla bezpieczeństwa systemów informatycznych.</div>
-        <div></div>
-        <div class="flex items-center justify-center md:justify-end">
-          <a href="mailto:help@cert.ngo" class="px-12 py-3 font-bold text-white bg-greenish hover:bg-box">help@cert.ngo</a>
-        </div>
       </div>
-    </section>
-
-<div class="relative bg-white py-2 sm:py-2 lg:py-2">
-  <div class="mx-auto max-w-md text-left sm:max-w-3xl lg:max-w-7xl ">
-    <div class="mt-2">
-      <div class="grid grid-cols-1 gap-8 sm:grid-cols-1 lg:grid-cols-1 mb-6">
-        <div class="pt-6">
-          <div class="flow-root bg-box px-6 pb-8">
-            <div class="mt-6">
-            
-              <div class="mt-5 text-base text-gray-100">
-                <p class="text-xl">The Cert NGO project's goal is to support non-governmental organisations in building security awareness and responding to cybersecurity threats. Our aim is also to help NGOs protect their data and provide support in the event of an attack.</p>
-  
-                <p class="pt-4 font-bold">As part of the Cert NGO project, we offer the following support free of charge to non-governmental organisations:
-                </p>
-    
-                <ul class="pt-4 ml-6 list-disc text-left">
-                  <li >network and information systems security monitoring</li>
-                  <li> security audits</li>
-                  <li>system and network penetration testing</li>
-                  <li>IT security threat detection system</li>
-                  <li>consultations and training for employees of the organisation</li>
-                  <li>support in handling incidents, including mitigating impact and post-incident review</li>
-                  <li>support in contacting offices responsible for the protection of personal data</li>
-                  <li>services in the field of forensic IT and securing evidence material</li>
-                  <li>support in threat modelling and designing processes aiming at its prevention or reduction</li>
-    
-                </ul>
-                <p class="py-4">Please contact us at <span class="text-greenish">help@cert.ngo</span></p>
-                <p class="py-4">
-               <span class="inline-flex items-center px-3 py-2 font-medium text-gray-800 bg-gray-100 text-md">Due to limited resources and the current situation in Ukraine, we cannot help all interested organisations. Therefore, we prioritise NGOs promoting human rights, anti-discrimination, and supporting refugees.</span>
-               </p>
-             
-            </div>
-          </div>
-        </div>
-
-   
-
-      </div>
-    </div>
+      <div>
+        <h2>Security audits</h2>
+        <div class="mail-address">
+    <a class="mail-link" href="mailto:audyt@cert.ngo">audyt@cert.ngo</a>
+    <button class="copy" type="button" data-copy="audyt@cert.ngo" aria-label="Copy email address · audyt@cert.ngo" title="Copy email address">
+      <svg class="icon icon-copy" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#copy"></use>
+  </svg><svg class="icon icon-check-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#check-check"></use>
+  </svg>
+    </button>
+    <span class="copy-status" role="status" data-copied="Email address copied" data-selected="Address selected. Copy it manually."></span>
   </div>
-</div>
-
-
-
-
-  <section class="px-16 pb-16 bg-grayish">
-    <h3
-      class="items-center py-8 mx-auto text-2xl font-extrabold text-center text-white sm:text-4xl md:py-12 max-w-7xl md:text-left md:items-start">
-      Operatorem projektu CERT.NGO jest fundacja <span class="text-greenish"><a href="https://4sektor.pl">Czwarty Sektor</a></span></h3>
-
-    <div class="grid grid-cols-1 gap-4 mx-auto max-w-7xl md:grid-cols-3 md:mb-16">
-      <div class="items-center justify-center text-center text-white md:text-left md:items-start md:justify-start">
-        <p class="pb-8">Padłeś ofiarą ataku? Masz problem z bezpieczeństwem w swojej organizacji? Napisz na adres <a href="mailto:help@cert.ngo">help@cert.ngo</a></p>
-      <p>Potrzebujesz audytu bezpieczeństwa w swojej organizacji? Napisz na adres: <a href="mailto:audyt@cert.ngo">audyt@cert.ngo</a></p>
-</div>
-      <div></div>
-      <div></div>
-    </div>
-    <div class="grid grid-cols-1 gap-4 mx-auto max-w-7xl md:grid-cols-3 md:mb-16">
-      <div></div>
-      <div></div>
-      <div class="flex items-center justify-center md:justify-end">
-        <a href="mailto:help@cert.ngo" class="px-12 py-3 font-bold text-white bg-greenish">help@cert.ngo</a>
       </div>
     </div>
-  </section>
-  <section class="p-2 text-center text-white bg-4sektor text-md">
-    Fundacja Czwarty Sektor
-    Chmielna 122/113
-    00-801 Warszawa
-  </section>
-  </body>
-
+  </footer>
+  <dialog id="incydent" aria-labelledby="title-incydent">
+      <div class="dialog-body">
+        <button type="button" class="dialog-close" aria-label="Close" autofocus><svg class="icon icon-x" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#x"></use>
+  </svg></button>
+        <span class="service-icon incydent" aria-hidden="true"></span>
+        <h2 id="title-incydent">Report incident</h2>
+        <p>If someone has taken over your email, attacked your website or accessed your data, we can investigate what happened and preserve evidence. We can also help you contact the data protection authority.</p>
+        <h3>What to include in your email</h3>
+        <p>Include your organisation’s name, what you noticed and when, and a safe way to reach you. Leave out passwords, sign-in codes and personal details of the people you support.</p>
+        <div class="mail-address">
+    <a class="mail-link" href="mailto:help@cert.ngo">help@cert.ngo</a>
+    <button class="copy" type="button" data-copy="help@cert.ngo" aria-label="Copy email address · help@cert.ngo" title="Copy email address">
+      <svg class="icon icon-copy" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#copy"></use>
+  </svg><svg class="icon icon-check-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#check-check"></use>
+  </svg>
+    </button>
+    <span class="copy-status" role="status" data-copied="Email address copied" data-selected="Address selected. Copy it manually."></span>
+  </div>
+        <a class="button primary" href="mailto:help@cert.ngo?subject=Incident%20report"><svg class="icon icon-mail" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#mail"></use>
+  </svg>Open email app</a>
+      </div>
+    </dialog>
+<dialog id="audyt" aria-labelledby="title-audyt">
+      <div class="dialog-body">
+        <button type="button" class="dialog-close" aria-label="Close" autofocus><svg class="icon icon-x" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#x"></use>
+  </svg></button>
+        <span class="service-icon audyt" aria-hidden="true"></span>
+        <h2 id="title-audyt">Request audit</h2>
+        <p>We identify where your organisation’s data may be at risk, review your safeguards and carry out penetration tests. Together, we prioritise the changes that will make the biggest difference.</p>
+        <h3>What to include in your email</h3>
+        <p>Introduce your organisation, tell us which systems or services you would like us to review and describe your main concerns.</p>
+        <div class="mail-address">
+    <a class="mail-link" href="mailto:audyt@cert.ngo">audyt@cert.ngo</a>
+    <button class="copy" type="button" data-copy="audyt@cert.ngo" aria-label="Copy email address · audyt@cert.ngo" title="Copy email address">
+      <svg class="icon icon-copy" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#copy"></use>
+  </svg><svg class="icon icon-check-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#check-check"></use>
+  </svg>
+    </button>
+    <span class="copy-status" role="status" data-copied="Email address copied" data-selected="Address selected. Copy it manually."></span>
+  </div>
+        <a class="button primary" href="mailto:audyt@cert.ngo?subject=Security%20audit%20request"><svg class="icon icon-mail" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#mail"></use>
+  </svg>Open email app</a>
+      </div>
+    </dialog>
+<dialog id="monitoring" aria-labelledby="title-monitoring">
+      <div class="dialog-body">
+        <button type="button" class="dialog-close" aria-label="Close" autofocus><svg class="icon icon-x" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#x"></use>
+  </svg></button>
+        <span class="service-icon monitoring" aria-hidden="true"></span>
+        <h2 id="title-monitoring">Threat monitoring</h2>
+        <p>We work with you to identify the services your team relies on most. We monitor their security and help you decide how to respond to alerts.</p>
+        <h3>What to include in your email</h3>
+        <p>Include your organisation’s name, the services you would like us to monitor and who should receive alerts.</p>
+        <div class="mail-address">
+    <a class="mail-link" href="mailto:help@cert.ngo">help@cert.ngo</a>
+    <button class="copy" type="button" data-copy="help@cert.ngo" aria-label="Copy email address · help@cert.ngo" title="Copy email address">
+      <svg class="icon icon-copy" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#copy"></use>
+  </svg><svg class="icon icon-check-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#check-check"></use>
+  </svg>
+    </button>
+    <span class="copy-status" role="status" data-copied="Email address copied" data-selected="Address selected. Copy it manually."></span>
+  </div>
+        <a class="button primary" href="mailto:help@cert.ngo?subject=Threat%20monitoring%20for%20an%20NGO"><svg class="icon icon-mail" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#mail"></use>
+  </svg>Open email app</a>
+      </div>
+    </dialog>
+<dialog id="szkolenia" aria-labelledby="title-szkolenia">
+      <div class="dialog-body">
+        <button type="button" class="dialog-close" aria-label="Close" autofocus><svg class="icon icon-x" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#x"></use>
+  </svg></button>
+        <span class="service-icon szkolenia" aria-hidden="true"></span>
+        <h2 id="title-szkolenia">Training and advice</h2>
+        <p>Our training covers everyday situations such as receiving a suspicious email and sharing documents. We can also help you assess risks and agree on how to handle data.</p>
+        <h3>What to include in your email</h3>
+        <p>Tell us what your organisation does, how many people would join the session and what questions you would like to discuss.</p>
+        <div class="mail-address">
+    <a class="mail-link" href="mailto:help@cert.ngo">help@cert.ngo</a>
+    <button class="copy" type="button" data-copy="help@cert.ngo" aria-label="Copy email address · help@cert.ngo" title="Copy email address">
+      <svg class="icon icon-copy" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#copy"></use>
+  </svg><svg class="icon icon-check-check" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#check-check"></use>
+  </svg>
+    </button>
+    <span class="copy-status" role="status" data-copied="Email address copied" data-selected="Address selected. Copy it manually."></span>
+  </div>
+        <a class="button primary" href="mailto:help@cert.ngo?subject=Training%20or%20advice%20for%20an%20NGO"><svg class="icon icon-mail" aria-hidden="true" focusable="false" width="24" height="24">
+    <use href="/assets/icons.svg#mail"></use>
+  </svg>Open email app</a>
+      </div>
+    </dialog>
+</body>
 </html>
-
-  
